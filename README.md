@@ -17,9 +17,9 @@ testing.
 ## Repository Contents
 GenoHybrid-VEP is a research project exploring the classification of genomic variants using complementary sequence, tabular, and graph-based representations. The project combines a convolutional neural network (CNN), a multilayer perceptron (MLP), and a graph convolutional network (GCN), with fusion experiments designed to investigate whether combining these modalities improves classification.
 
-The planned application layer will allow users to upload a VCF file through a web interface, process variants through a FastAPI backend, and view downloadable predictions and model explanations.
+The application layer in `webapp/` lets users to upload a VCF file through a web interface, process variants through a FastAPI backend, and view downloadable predictions and model explanations.
 
-> **Project status:** Research pipeline and model experiments are under development. The FastAPI service and VCF-upload frontend described below are planned components and should not be considered implemented until they are available in the repository.
+> **Project status:** The full web app is now in the [`webapp/`](webapp/) folder: a React frontend, a FastAPI backend with PostgreSQL, and the trained tri-modal model wired in for live predictions. See [`webapp/README.md`](webapp/README.md) to run it.
 
 > **Research disclaimer:** This is a research prototype, not a clinical diagnostic system. Predictions must not be used as the sole basis for medical decisions.
 
