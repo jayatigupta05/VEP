@@ -309,7 +309,3 @@ prediction_outputs/
   preprocessing logic, and checkpoint architecture used during training.
 - Probability outputs should not be interpreted as calibrated clinical risk
   unless calibration has been separately evaluated.
-
-## License
-
-Add a `LICENSE` file before distributing or reusing this repository publicly.
